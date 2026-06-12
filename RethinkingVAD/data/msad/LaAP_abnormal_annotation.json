@@ -1,0 +1,1202 @@
+[
+    {
+        "vid": "Assault_2",
+        "spans": [
+            [
+                1.6015000000000001,
+                7.842
+            ]
+        ],
+        "duration_s": 7.875
+    },
+    {
+        "vid": "Assault_4",
+        "spans": [
+            [
+                1.3175,
+                17.184
+            ]
+        ],
+        "duration_s": 17.184
+    },
+    {
+        "vid": "Assault_7",
+        "spans": [
+            [
+                7.0037433155080215,
+                12.48
+            ]
+        ],
+        "duration_s": 12.48
+    },
+    {
+        "vid": "Assault_8",
+        "spans": [
+            [
+                5.300000000000001,
+                17.733
+            ]
+        ],
+        "duration_s": 34.317
+    },
+    {
+        "vid": "Assault_11",
+        "spans": [
+            [
+                0.0,
+                10.333
+            ]
+        ],
+        "duration_s": 27.2
+    },
+    {
+        "vid": "Assault_13",
+        "spans": [
+            [
+                0.0,
+                19.069
+            ]
+        ],
+        "duration_s": 29.621
+    },
+    {
+        "vid": "Assault_14",
+        "spans": [
+            [
+                2.6833603238866397,
+                16.467
+            ]
+        ],
+        "duration_s": 16.467
+    },
+    {
+        "vid": "Assault_15",
+        "spans": [
+            [
+                1.1835,
+                7.234
+            ]
+        ],
+        "duration_s": 8.834
+    },
+    {
+        "vid": "Explosion_1",
+        "spans": [
+            [
+                0.0,
+                12.167
+            ]
+        ],
+        "duration_s": 12.167
+    },
+    {
+        "vid": "Explosion_3",
+        "spans": [
+            [
+                14.7335,
+                15.667
+            ]
+        ],
+        "duration_s": 15.667
+    },
+    {
+        "vid": "Explosion_5",
+        "spans": [
+            [
+                1.6665,
+                8.434
+            ]
+        ],
+        "duration_s": 8.434
+    },
+    {
+        "vid": "Explosion_7",
+        "spans": [
+            [
+                1.9015,
+                13.948
+            ]
+        ],
+        "duration_s": 13.948
+    },
+    {
+        "vid": "Explosion_9",
+        "spans": [
+            [
+                5.55,
+                12.7
+            ]
+        ],
+        "duration_s": 12.7
+    },
+    {
+        "vid": "Explosion_11",
+        "spans": [
+            [
+                3.3331975881261595,
+                16.000296846011132
+            ]
+        ],
+        "duration_s": 17.967
+    },
+    {
+        "vid": "Explosion_13",
+        "spans": [
+            [
+                15.91,
+                27.12
+            ]
+        ],
+        "duration_s": 27.12
+    },
+    {
+        "vid": "Explosion_15",
+        "spans": [
+            [
+                13.482698315467076,
+                45.001
+            ]
+        ],
+        "duration_s": 45.035
+    },
+    {
+        "vid": "Fighting_3",
+        "spans": [
+            [
+                11.1,
+                34.4
+            ]
+        ],
+        "duration_s": 34.4
+    },
+    {
+        "vid": "Fighting_4",
+        "spans": [
+            [
+                1.4517808764940239,
+                8.376
+            ]
+        ],
+        "duration_s": 8.376
+    },
+    {
+        "vid": "Fighting_7",
+        "spans": [
+            [
+                0.0,
+                14.067
+            ]
+        ],
+        "duration_s": 14.067
+    },
+    {
+        "vid": "Fighting_10",
+        "spans": [
+            [
+                4.987982728842833,
+                19.966
+            ]
+        ],
+        "duration_s": 19.966
+    },
+    {
+        "vid": "Fighting_12",
+        "spans": [
+            [
+                12.649999999999999,
+                24.9
+            ]
+        ],
+        "duration_s": 24.9
+    },
+    {
+        "vid": "Fighting_13",
+        "spans": [
+            [
+                28.22,
+                69.04
+            ]
+        ],
+        "duration_s": 69.08
+    },
+    {
+        "vid": "Fire_2",
+        "spans": [
+            [
+                0.0,
+                7.174
+            ]
+        ],
+        "duration_s": 7.174
+    },
+    {
+        "vid": "Fire_4",
+        "spans": [
+            [
+                0.0,
+                18.567
+            ]
+        ],
+        "duration_s": 18.567
+    },
+    {
+        "vid": "Fire_6",
+        "spans": [
+            [
+                3.9355,
+                8.142
+            ]
+        ],
+        "duration_s": 8.142
+    },
+    {
+        "vid": "Fire_8",
+        "spans": [
+            [
+                0.0,
+                10.01
+            ]
+        ],
+        "duration_s": 10.01
+    },
+    {
+        "vid": "Fire_11",
+        "spans": [
+            [
+                0.0,
+                7.32
+            ]
+        ],
+        "duration_s": 7.32
+    },
+    {
+        "vid": "Fire_12",
+        "spans": [
+            [
+                33.2,
+                127.2
+            ]
+        ],
+        "duration_s": 127.2
+    },
+    {
+        "vid": "Fire_15",
+        "spans": [
+            [
+                0.0,
+                20.187
+            ]
+        ],
+        "duration_s": 20.187
+    },
+    {
+        "vid": "Fire_16",
+        "spans": [
+            [
+                0.11666666666666667,
+                24.9
+            ]
+        ],
+        "duration_s": 24.9
+    },
+    {
+        "vid": "Fire_20",
+        "spans": [
+            [
+                4.100167050691244,
+                14.467
+            ]
+        ],
+        "duration_s": 14.467
+    },
+    {
+        "vid": "Fire_21",
+        "spans": [
+            [
+                0.46651597444089454,
+                10.434
+            ]
+        ],
+        "duration_s": 10.434
+    },
+    {
+        "vid": "Fire_22",
+        "spans": [
+            [
+                3.750253986332574,
+                14.634
+            ]
+        ],
+        "duration_s": 14.634
+    },
+    {
+        "vid": "Fire_24",
+        "spans": [
+            [
+                10.5,
+                16.467
+            ]
+        ],
+        "duration_s": 16.467
+    },
+    {
+        "vid": "Object_falling_3",
+        "spans": [
+            [
+                3.0501668539325846,
+                29.667
+            ]
+        ],
+        "duration_s": 29.667
+    },
+    {
+        "vid": "Object_falling_4",
+        "spans": [
+            [
+                3.085,
+                7.341
+            ]
+        ],
+        "duration_s": 7.675
+    },
+    {
+        "vid": "Object_falling_7",
+        "spans": [
+            [
+                6.95,
+                12.313
+            ]
+        ],
+        "duration_s": 13.147
+    },
+    {
+        "vid": "Object_falling_9",
+        "spans": [
+            [
+                1.95,
+                35.167
+            ]
+        ],
+        "duration_s": 35.167
+    },
+    {
+        "vid": "Object_falling_11",
+        "spans": [
+            [
+                5.372104534005038,
+                8.742
+            ]
+        ],
+        "duration_s": 13.247
+    },
+    {
+        "vid": "Object_falling_14",
+        "spans": [
+            [
+                3.383379746835443,
+                13.167
+            ]
+        ],
+        "duration_s": 13.167
+    },
+    {
+        "vid": "Object_falling_15",
+        "spans": [
+            [
+                0.44,
+                21.2
+            ]
+        ],
+        "duration_s": 23.84
+    },
+    {
+        "vid": "Object_falling_17",
+        "spans": [
+            [
+                7.5165,
+                12.667
+            ]
+        ],
+        "duration_s": 12.7
+    },
+    {
+        "vid": "Object_falling_19",
+        "spans": [
+            [
+                0.48350000000000004,
+                2.867
+            ]
+        ],
+        "duration_s": 2.867
+    },
+    {
+        "vid": "Object_falling_21",
+        "spans": [
+            [
+                5.699999999999999,
+                8.6
+            ]
+        ],
+        "duration_s": 14.9
+    },
+    {
+        "vid": "People_falling_1",
+        "spans": [
+            [
+                1.635,
+                4.204
+            ]
+        ],
+        "duration_s": 10.945
+    },
+    {
+        "vid": "People_falling_3",
+        "spans": [
+            [
+                5.773,
+                7.875
+            ]
+        ],
+        "duration_s": 7.875
+    },
+    {
+        "vid": "People_falling_5",
+        "spans": [
+            [
+                3.8855,
+                6.975
+            ]
+        ],
+        "duration_s": 7.008
+    },
+    {
+        "vid": "People_falling_7",
+        "spans": [
+            [
+                3.3535620437956206,
+                7.274
+            ]
+        ],
+        "duration_s": 9.143
+    },
+    {
+        "vid": "People_falling_10",
+        "spans": [
+            [
+                4.786,
+                10.044
+            ]
+        ],
+        "duration_s": 10.077
+    },
+    {
+        "vid": "People_falling_11",
+        "spans": [
+            [
+                1.468396017699115,
+                7.508
+            ]
+        ],
+        "duration_s": 7.541
+    },
+    {
+        "vid": "People_falling_14",
+        "spans": [
+            [
+                2.5860000000000003,
+                5.372
+            ]
+        ],
+        "duration_s": 7.508
+    },
+    {
+        "vid": "People_falling_16",
+        "spans": [
+            [
+                3.1515000000000004,
+                6.607
+            ]
+        ],
+        "duration_s": 9.577
+    },
+    {
+        "vid": "People_falling_18",
+        "spans": [
+            [
+                1.917695035460993,
+                9.2
+            ]
+        ],
+        "duration_s": 9.41
+    },
+    {
+        "vid": "People_falling_20",
+        "spans": [
+            [
+                2.2691785714285713,
+                5.2
+            ]
+        ],
+        "duration_s": 8.409
+    },
+    {
+        "vid": "People_falling_23",
+        "spans": [
+            [
+                1.0345,
+                8.175
+            ]
+        ],
+        "duration_s": 8.175
+    },
+    {
+        "vid": "People_falling_24",
+        "spans": [
+            [
+                4.488137440758294,
+                7.041
+            ]
+        ],
+        "duration_s": 7.041
+    },
+    {
+        "vid": "People_falling_25",
+        "spans": [
+            [
+                2.6194358974358973,
+                7.808
+            ]
+        ],
+        "duration_s": 7.808
+    },
+    {
+        "vid": "People_falling_26",
+        "spans": [
+            [
+                2.602690265486726,
+                7.541
+            ]
+        ],
+        "duration_s": 7.541
+    },
+    {
+        "vid": "People_falling_28",
+        "spans": [
+            [
+                3.902,
+                7.742
+            ]
+        ],
+        "duration_s": 7.742
+    },
+    {
+        "vid": "People_falling_31",
+        "spans": [
+            [
+                5.45,
+                11.512
+            ]
+        ],
+        "duration_s": 11.512
+    },
+    {
+        "vid": "People_falling_32",
+        "spans": [
+            [
+                3.5205,
+                19.387
+            ]
+        ],
+        "duration_s": 19.387
+    },
+    {
+        "vid": "People_falling_36",
+        "spans": [
+            [
+                4.669206008583691,
+                7.775
+            ]
+        ],
+        "duration_s": 7.775
+    },
+    {
+        "vid": "People_falling_37",
+        "spans": [
+            [
+                4.721500000000001,
+                9.877
+            ]
+        ],
+        "duration_s": 9.877
+    },
+    {
+        "vid": "People_falling_38",
+        "spans": [
+            [
+                2.6695617529880478,
+                7.408254980079681
+            ]
+        ],
+        "duration_s": 8.376
+    },
+    {
+        "vid": "People_falling_40",
+        "spans": [
+            [
+                2.686029411764706,
+                9.076
+            ]
+        ],
+        "duration_s": 9.076
+    },
+    {
+        "vid": "People_falling_42",
+        "spans": [
+            [
+                2.8,
+                10.533566371681415
+            ]
+        ],
+        "duration_s": 15.067
+    },
+    {
+        "vid": "Robbery_2",
+        "spans": [
+            [
+                24.354,
+                41.37
+            ]
+        ],
+        "duration_s": 41.403
+    },
+    {
+        "vid": "Robbery_4",
+        "spans": [
+            [
+                1.4,
+                9.48
+            ]
+        ],
+        "duration_s": 9.48
+    },
+    {
+        "vid": "Robbery_7",
+        "spans": [
+            [
+                0.26,
+                17.2
+            ]
+        ],
+        "duration_s": 17.2
+    },
+    {
+        "vid": "Robbery_8",
+        "spans": [
+            [
+                4.2540000000000004,
+                12.913
+            ]
+        ],
+        "duration_s": 14.148
+    },
+    {
+        "vid": "Robbery_11",
+        "spans": [
+            [
+                1.9184999999999999,
+                17.918
+            ]
+        ],
+        "duration_s": 17.918
+    },
+    {
+        "vid": "Robbery_13",
+        "spans": [
+            [
+                2.1024284164859,
+                15.383
+            ]
+        ],
+        "duration_s": 15.383
+    },
+    {
+        "vid": "Robbery_15",
+        "spans": [
+            [
+                3.44,
+                13.36
+            ]
+        ],
+        "duration_s": 13.36
+    },
+    {
+        "vid": "Robbery_17",
+        "spans": [
+            [
+                1.3695825049701789,
+                5.993
+            ]
+        ],
+        "duration_s": 16.84
+    },
+    {
+        "vid": "Robbery_19",
+        "spans": [
+            [
+                13.5165,
+                65.267
+            ]
+        ],
+        "duration_s": 65.267
+    },
+    {
+        "vid": "Robbery_21",
+        "spans": [
+            [
+                3.4183930942895087,
+                25.093
+            ]
+        ],
+        "duration_s": 25.126
+    },
+    {
+        "vid": "Robbery_23",
+        "spans": [
+            [
+                0.01668362831858407,
+                7.541
+            ]
+        ],
+        "duration_s": 7.541
+    },
+    {
+        "vid": "Robbery_27",
+        "spans": [
+            [
+                0.0,
+                18.734
+            ]
+        ],
+        "duration_s": 18.767
+    },
+    {
+        "vid": "Robbery_28",
+        "spans": [
+            [
+                0.016666899441340782,
+                23.867
+            ]
+        ],
+        "duration_s": 23.867
+    },
+    {
+        "vid": "Robbery_29",
+        "spans": [
+            [
+                3.1008490566037734,
+                10.609
+            ]
+        ],
+        "duration_s": 10.609
+    },
+    {
+        "vid": "Shooting_2",
+        "spans": [
+            [
+                4.17,
+                9.44
+            ]
+        ],
+        "duration_s": 9.48
+    },
+    {
+        "vid": "Shooting_4",
+        "spans": [
+            [
+                0.3335,
+                9.467
+            ]
+        ],
+        "duration_s": 9.467
+    },
+    {
+        "vid": "Shooting_5",
+        "spans": [
+            [
+                2.98,
+                7.08
+            ]
+        ],
+        "duration_s": 7.08
+    },
+    {
+        "vid": "Shooting_6",
+        "spans": [
+            [
+                1.38,
+                10.96
+            ]
+        ],
+        "duration_s": 12.36
+    },
+    {
+        "vid": "Shooting_10",
+        "spans": [
+            [
+                4.535500000000001,
+                16.65
+            ]
+        ],
+        "duration_s": 30.131
+    },
+    {
+        "vid": "Shooting_12",
+        "spans": [
+            [
+                4.284,
+                7.467
+            ]
+        ],
+        "duration_s": 7.467
+    },
+    {
+        "vid": "Shooting_13",
+        "spans": [
+            [
+                4.6165,
+                13.767
+            ]
+        ],
+        "duration_s": 13.767
+    },
+    {
+        "vid": "Shooting_16",
+        "spans": [
+            [
+                0.0,
+                8.1
+            ]
+        ],
+        "duration_s": 8.1
+    },
+    {
+        "vid": "Shooting_17",
+        "spans": [
+            [
+                8.1835,
+                16.834
+            ]
+        ],
+        "duration_s": 16.834
+    },
+    {
+        "vid": "Traffic_accident_2",
+        "spans": [
+            [
+                6.0335,
+                12.2
+            ]
+        ],
+        "duration_s": 12.2
+    },
+    {
+        "vid": "Traffic_accident_4",
+        "spans": [
+            [
+                0.0,
+                6.2
+            ]
+        ],
+        "duration_s": 11.2
+    },
+    {
+        "vid": "Traffic_accident_7",
+        "spans": [
+            [
+                2.5999999999999996,
+                8.8
+            ]
+        ],
+        "duration_s": 11.934
+    },
+    {
+        "vid": "Traffic_accident_8",
+        "spans": [
+            [
+                0.6499999999999999,
+                11.767
+            ]
+        ],
+        "duration_s": 11.8
+    },
+    {
+        "vid": "Traffic_accident_11",
+        "spans": [
+            [
+                3.654,
+                9.777
+            ]
+        ],
+        "duration_s": 9.777
+    },
+    {
+        "vid": "Traffic_accident_12",
+        "spans": [
+            [
+                2.385673126614987,
+                12.913
+            ]
+        ],
+        "duration_s": 12.913
+    },
+    {
+        "vid": "Traffic_accident_15",
+        "spans": [
+            [
+                3.3021000000000003,
+                12.012
+            ]
+        ],
+        "duration_s": 12.012
+    },
+    {
+        "vid": "Traffic_accident_16",
+        "spans": [
+            [
+                3.3535415019762844,
+                6.573
+            ]
+        ],
+        "duration_s": 8.442
+    },
+    {
+        "vid": "Traffic_accident_19",
+        "spans": [
+            [
+                1.35,
+                7.834
+            ]
+        ],
+        "duration_s": 7.834
+    },
+    {
+        "vid": "Traffic_accident_20",
+        "spans": [
+            [
+                10.816792343387473,
+                14.367
+            ]
+        ],
+        "duration_s": 14.367
+    },
+    {
+        "vid": "Traffic_accident_21",
+        "spans": [
+            [
+                3.653627521613833,
+                7.241
+            ]
+        ],
+        "duration_s": 23.157
+    },
+    {
+        "vid": "Traffic_accident_23",
+        "spans": [
+            [
+                5.8225,
+                15.016
+            ]
+        ],
+        "duration_s": 15.016
+    },
+    {
+        "vid": "Traffic_accident_25",
+        "spans": [
+            [
+                2.636,
+                9.143
+            ]
+        ],
+        "duration_s": 9.143
+    },
+    {
+        "vid": "Traffic_accident_26",
+        "spans": [
+            [
+                4.1005,
+                6.734
+            ]
+        ],
+        "duration_s": 6.767
+    },
+    {
+        "vid": "Traffic_accident_27",
+        "spans": [
+            [
+                1.2166931330472104,
+                4.434
+            ]
+        ],
+        "duration_s": 7.767
+    },
+    {
+        "vid": "Traffic_accident_31",
+        "spans": [
+            [
+                8.449833333333334,
+                16.067
+            ]
+        ],
+        "duration_s": 16.1
+    },
+    {
+        "vid": "Traffic_accident_32",
+        "spans": [
+            [
+                7.4448920308483295,
+                13.36
+            ]
+        ],
+        "duration_s": 13.36
+    },
+    {
+        "vid": "Traffic_accident_35",
+        "spans": [
+            [
+                13.633333333333333,
+                18.6
+            ]
+        ],
+        "duration_s": 27
+    },
+    {
+        "vid": "Traffic_accident_36",
+        "spans": [
+            [
+                0.6605,
+                4.6000000000000005
+            ]
+        ],
+        "duration_s": 10
+    },
+    {
+        "vid": "Traffic_accident_39",
+        "spans": [
+            [
+                5.74,
+                20.08
+            ]
+        ],
+        "duration_s": 20.12
+    },
+    {
+        "vid": "Vandalism_1",
+        "spans": [
+            [
+                20.895,
+                31.265
+            ]
+        ],
+        "duration_s": 33.467
+    },
+    {
+        "vid": "Vandalism_3",
+        "spans": [
+            [
+                1.80195085995086,
+                13.581
+            ]
+        ],
+        "duration_s": 13.581
+    },
+    {
+        "vid": "Vandalism_4",
+        "spans": [
+            [
+                16.884,
+                21.455
+            ]
+        ],
+        "duration_s": 21.822
+    },
+    {
+        "vid": "Vandalism_6",
+        "spans": [
+            [
+                2.8696733547351525,
+                20.755
+            ]
+        ],
+        "duration_s": 20.788
+    },
+    {
+        "vid": "Vandalism_9",
+        "spans": [
+            [
+                1.718699134199134,
+                11.245
+            ]
+        ],
+        "duration_s": 15.416
+    },
+    {
+        "vid": "Vandalism_12",
+        "spans": [
+            [
+                0.01666710182767624,
+                12.767
+            ]
+        ],
+        "duration_s": 12.767
+    },
+    {
+        "vid": "Water_incident_2",
+        "spans": [
+            [
+                1.6515,
+                8.042
+            ]
+        ],
+        "duration_s": 8.042
+    },
+    {
+        "vid": "Water_incident_4",
+        "spans": [
+            [
+                14.1,
+                25.326
+            ]
+        ],
+        "duration_s": 25.326
+    },
+    {
+        "vid": "Water_incident_6",
+        "spans": [
+            [
+                1.066683568677792,
+                25.993
+            ]
+        ],
+        "duration_s": 25.993
+    },
+    {
+        "vid": "Water_incident_8",
+        "spans": [
+            [
+                0.0,
+                19.8
+            ]
+        ],
+        "duration_s": 19.8
+    },
+    {
+        "vid": "Water_incident_10",
+        "spans": [
+            [
+                16.4,
+                33.0
+            ]
+        ],
+        "duration_s": 33
+    }
+]

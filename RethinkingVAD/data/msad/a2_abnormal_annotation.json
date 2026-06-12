@@ -1,0 +1,1214 @@
+[
+    {
+        "vid": "Water_incident_4",
+        "duration_s": 25.326,
+        "spans": [
+            [
+                14.2,
+                25
+            ]
+        ]
+    },
+    {
+        "vid": "Traffic_accident_36",
+        "duration_s": 10,
+        "spans": [
+            [
+                0.8,
+                3.8
+            ]
+        ]
+    },
+    {
+        "vid": "Traffic_accident_11",
+        "duration_s": 9.777,
+        "spans": [
+            [
+                3.937,
+                6.807
+            ]
+        ]
+    },
+    {
+        "vid": "Robbery_19",
+        "duration_s": 65.267,
+        "spans": [
+            [
+                13.6,
+                62.2
+            ]
+        ]
+    },
+    {
+        "vid": "Explosion_7",
+        "duration_s": 13.948,
+        "spans": [
+            [
+                1,
+                3.8
+            ],
+            [
+                5.4,
+                6.2
+            ],
+            [
+                9.6,
+                13.6
+            ]
+        ]
+    },
+    {
+        "vid": "Robbery_23",
+        "duration_s": 7.541,
+        "spans": [
+            [
+                0,
+                7.508
+            ]
+        ]
+    },
+    {
+        "vid": "Fire_11",
+        "duration_s": 7.32,
+        "spans": [
+            [
+                0,
+                7.3
+            ]
+        ]
+    },
+    {
+        "vid": "Assault_7",
+        "duration_s": 12.48,
+        "spans": [
+            [
+                7,
+                8.8
+            ]
+        ]
+    },
+    {
+        "vid": "People_falling_31",
+        "duration_s": 11.512,
+        "spans": [
+            [
+                5.5,
+                9.6
+            ]
+        ]
+    },
+    {
+        "vid": "Fire_15",
+        "duration_s": 20.187,
+        "spans": [
+            [
+                0,
+                19.8
+            ]
+        ]
+    },
+    {
+        "vid": "Traffic_accident_32",
+        "duration_s": 13.36,
+        "spans": [
+            [
+                7.9,
+                13.36
+            ]
+        ]
+    },
+    {
+        "vid": "Robbery_29",
+        "duration_s": 10.609,
+        "spans": [
+            [
+                4.2,
+                10.4
+            ]
+        ]
+    },
+    {
+        "vid": "Robbery_13",
+        "duration_s": 15.383,
+        "spans": [
+            [
+                3.6,
+                15
+            ]
+        ]
+    },
+    {
+        "vid": "People_falling_23",
+        "duration_s": 8.175,
+        "spans": [
+            [
+                1.168,
+                2.369
+            ]
+        ]
+    },
+    {
+        "vid": "Traffic_accident_19",
+        "duration_s": 7.834,
+        "spans": [
+            [
+                1.667,
+                2.934
+            ]
+        ]
+    },
+    {
+        "vid": "Vandalism_12",
+        "duration_s": 12.767,
+        "spans": [
+            [
+                0.0,
+                12.7
+            ]
+        ]
+    },
+    {
+        "vid": "Traffic_accident_23",
+        "duration_s": 15.016,
+        "spans": [
+            [
+                12.313,
+                13.581
+            ]
+        ]
+    },
+    {
+        "vid": "People_falling_3",
+        "duration_s": 7.875,
+        "spans": [
+            [
+                4.773,
+                7.1
+            ]
+        ]
+    },
+    {
+        "vid": "People_falling_32",
+        "duration_s": 19.387,
+        "spans": [
+            [
+                3.671,
+                5.172
+            ]
+        ]
+    },
+    {
+        "vid": "People_falling_42",
+        "duration_s": 15.067,
+        "spans": [
+            [
+                2.9,
+                5.133
+            ]
+        ]
+    },
+    {
+        "vid": "Fire_4",
+        "duration_s": 18.567,
+        "spans": [
+            [
+                0.0,
+                18.5
+            ]
+        ]
+    },
+    {
+        "vid": "Fire_8",
+        "duration_s": 10.01,
+        "spans": [
+            [
+                0.0,
+                10.0
+            ]
+        ]
+    },
+    {
+        "vid": "Fighting_10",
+        "duration_s": 19.966,
+        "spans": [
+            [
+                6,
+                19.6
+            ]
+        ]
+    },
+    {
+        "vid": "Object_falling_15",
+        "duration_s": 23.84,
+        "spans": [
+            [
+                0.8,
+                5.8
+            ]
+        ]
+    },
+    {
+        "vid": "Traffic_accident_2",
+        "duration_s": 12.2,
+        "spans": [
+            [
+                7,
+                12
+            ]
+        ]
+    },
+    {
+        "vid": "Assault_15",
+        "duration_s": 8.834,
+        "spans": [
+            [
+                0,
+                4.8
+            ]
+        ]
+    },
+    {
+        "vid": "Object_falling_3",
+        "duration_s": 29.667,
+        "spans": [
+            [
+                6.3,
+                29.634
+            ]
+        ]
+    },
+    {
+        "vid": "Shooting_10",
+        "duration_s": 30.131,
+        "spans": [
+            [
+                5.2,
+                15.2
+            ]
+        ]
+    },
+    {
+        "vid": "Assault_13",
+        "duration_s": 29.621,
+        "spans": [
+            [
+                0,
+                17.4
+            ]
+        ]
+    },
+    {
+        "vid": "Traffic_accident_35",
+        "duration_s": 27,
+        "spans": [
+            [
+                13.8,
+                15.867
+            ]
+        ]
+    },
+    {
+        "vid": "Shooting_12",
+        "duration_s": 7.467,
+        "spans": [
+            [
+                4.6,
+                6.8
+            ]
+        ]
+    },
+    {
+        "vid": "People_falling_11",
+        "duration_s": 7.541,
+        "spans": [
+            [
+                2,
+                4.8
+            ]
+        ]
+    },
+    {
+        "vid": "Shooting_13",
+        "duration_s": 13.767,
+        "spans": [
+            [
+                5.4,
+                13.4
+            ]
+        ]
+    },
+    {
+        "vid": "Fire_6",
+        "duration_s": 8.142,
+        "spans": [
+            [
+                3.9,
+                8
+            ]
+        ]
+    },
+    {
+        "vid": "Fire_20",
+        "duration_s": 14.467,
+        "spans": [
+            [
+                9.5,
+                14.434
+            ]
+        ]
+    },
+    {
+        "vid": "Explosion_5",
+        "duration_s": 8.434,
+        "spans": [
+            [
+                1.7,
+                4.867
+            ]
+        ]
+    },
+    {
+        "vid": "Explosion_3",
+        "duration_s": 15.667,
+        "spans": [
+            [
+                14.8,
+                15.4
+            ]
+        ]
+    },
+    {
+        "vid": "Traffic_accident_20",
+        "duration_s": 14.367,
+        "spans": [
+            [
+                11.034,
+                14.334
+            ]
+        ]
+    },
+    {
+        "vid": "Robbery_7",
+        "duration_s": 17.2,
+        "spans": [
+            [
+                1.16,
+                16.16
+            ]
+        ]
+    },
+    {
+        "vid": "People_falling_10",
+        "duration_s": 10.077,
+        "spans": [
+            [
+                5,
+                9
+            ]
+        ]
+    },
+    {
+        "vid": "Robbery_8",
+        "duration_s": 14.148,
+        "spans": [
+            [
+                6.573,
+                12.279
+            ]
+        ]
+    },
+    {
+        "vid": "Shooting_17",
+        "duration_s": 16.834,
+        "spans": [
+            [
+                9,
+                16.6
+            ]
+        ]
+    },
+    {
+        "vid": "Robbery_2",
+        "duration_s": 41.403,
+        "spans": [
+            [
+                26,
+                37.2
+            ]
+        ]
+    },
+    {
+        "vid": "Fire_16",
+        "duration_s": 24.9,
+        "spans": [
+            [
+                0.4,
+                24.6
+            ]
+        ]
+    },
+    {
+        "vid": "Shooting_16",
+        "duration_s": 8.1,
+        "spans": [
+            [
+                0,
+                8.1
+            ]
+        ]
+    },
+    {
+        "vid": "Water_incident_10",
+        "duration_s": 33,
+        "spans": [
+            [
+                0,
+                32.967
+            ]
+        ]
+    },
+    {
+        "vid": "Assault_8",
+        "duration_s": 34.317,
+        "spans": [
+            [
+                5.267,
+                14.233
+            ]
+        ]
+    },
+    {
+        "vid": "Traffic_accident_4",
+        "duration_s": 11.2,
+        "spans": [
+            [
+                0,
+                1.433
+            ]
+        ]
+    },
+    {
+        "vid": "Fire_24",
+        "duration_s": 16.467,
+        "spans": [
+            [
+                10.6,
+                16.2
+            ]
+        ]
+    },
+    {
+        "vid": "People_falling_18",
+        "duration_s": 9.41,
+        "spans": [
+            [
+                2.2,
+                9.2
+            ]
+        ]
+    },
+    {
+        "vid": "Fire_21",
+        "duration_s": 10.434,
+        "spans": [
+            [
+                0.8,
+                10.401
+            ]
+        ]
+    },
+    {
+        "vid": "Traffic_accident_7",
+        "duration_s": 11.934,
+        "spans": [
+            [
+                3.334,
+                6.734
+            ]
+        ]
+    },
+    {
+        "vid": "Explosion_13",
+        "duration_s": 27.12,
+        "spans": [
+            [
+                15.8,
+                26.8
+            ]
+        ]
+    },
+    {
+        "vid": "People_falling_25",
+        "duration_s": 7.808,
+        "spans": [
+            [
+                3.003,
+                5.839
+            ]
+        ]
+    },
+    {
+        "vid": "People_falling_24",
+        "duration_s": 7.041,
+        "spans": [
+            [
+                4.805,
+                6.14
+            ]
+        ]
+    },
+    {
+        "vid": "Assault_2",
+        "duration_s": 7.875,
+        "spans": [
+            [
+                4.204,
+                5.573
+            ]
+        ]
+    },
+    {
+        "vid": "Object_falling_4",
+        "duration_s": 7.675,
+        "spans": [
+            [
+                3.2,
+                5.8
+            ]
+        ]
+    },
+    {
+        "vid": "People_falling_37",
+        "duration_s": 9.877,
+        "spans": [
+            [
+                4.838,
+                6.54
+            ]
+        ]
+    },
+    {
+        "vid": "Water_incident_2",
+        "duration_s": 8.042,
+        "spans": [
+            [
+                3.304,
+                8.009
+            ]
+        ]
+    },
+    {
+        "vid": "Robbery_21",
+        "duration_s": 25.126,
+        "spans": [
+            [
+                3.8,
+                20.2
+            ]
+        ]
+    },
+    {
+        "vid": "People_falling_40",
+        "duration_s": 9.076,
+        "spans": [
+            [
+                4.538,
+                6.04
+            ]
+        ]
+    },
+    {
+        "vid": "Traffic_accident_8",
+        "duration_s": 11.8,
+        "spans": [
+            [
+                0.8,
+                2
+            ],
+            [
+                5.8,
+                7.8
+            ]
+        ]
+    },
+    {
+        "vid": "Traffic_accident_25",
+        "duration_s": 9.143,
+        "spans": [
+            [
+                2.97,
+                4.171
+            ]
+        ]
+    },
+    {
+        "vid": "Explosion_15",
+        "duration_s": 45.035,
+        "spans": [
+            [
+                13.6,
+                19.4
+            ]
+        ]
+    },
+    {
+        "vid": "Fighting_4",
+        "duration_s": 8.376,
+        "spans": [
+            [
+                1.6,
+                8
+            ]
+        ]
+    },
+    {
+        "vid": "Object_falling_17",
+        "duration_s": 12.7,
+        "spans": [
+            [
+                8.1,
+                9.367
+            ]
+        ]
+    },
+    {
+        "vid": "Vandalism_6",
+        "duration_s": 20.788,
+        "spans": [
+            [
+                3.0,
+                18.2
+            ]
+        ]
+    },
+    {
+        "vid": "Robbery_27",
+        "duration_s": 18.767,
+        "spans": [
+            [
+                0,
+                16.9
+            ]
+        ]
+    },
+    {
+        "vid": "Traffic_accident_26",
+        "duration_s": 6.767,
+        "spans": [
+            [
+                4.5,
+                5.667
+            ]
+        ]
+    },
+    {
+        "vid": "Traffic_accident_27",
+        "duration_s": 7.767,
+        "spans": [
+            [
+                1.4,
+                3.2
+            ]
+        ]
+    },
+    {
+        "vid": "People_falling_38",
+        "duration_s": 8.376,
+        "spans": [
+            [
+                3.037,
+                5.773
+            ]
+        ]
+    },
+    {
+        "vid": "Traffic_accident_12",
+        "duration_s": 12.913,
+        "spans": [
+            [
+                3.237,
+                8.542
+            ]
+        ]
+    },
+    {
+        "vid": "Robbery_15",
+        "duration_s": 13.36,
+        "spans": [
+            [
+                0.88,
+                13.32
+            ]
+        ]
+    },
+    {
+        "vid": "People_falling_36",
+        "duration_s": 7.775,
+        "spans": [
+            [
+                4.6,
+                7.4
+            ]
+        ]
+    },
+    {
+        "vid": "People_falling_26",
+        "duration_s": 7.541,
+        "spans": [
+            [
+                2.703,
+                4.371
+            ]
+        ]
+    },
+    {
+        "vid": "Fire_2",
+        "duration_s": 7.174,
+        "spans": [
+            [
+                0.0,
+                7.174
+            ]
+        ]
+    },
+    {
+        "vid": "Explosion_9",
+        "duration_s": 12.7,
+        "spans": [
+            [
+                6.4,
+                9
+            ]
+        ]
+    },
+    {
+        "vid": "Object_falling_9",
+        "duration_s": 35.167,
+        "spans": [
+            [
+                3.4,
+                34.6
+            ]
+        ]
+    },
+    {
+        "vid": "Water_incident_8",
+        "duration_s": 19.8,
+        "spans": [
+            [
+                0,
+                19.8
+            ]
+        ]
+    },
+    {
+        "vid": "Assault_14",
+        "duration_s": 16.467,
+        "spans": [
+            [
+                3,
+                12
+            ]
+        ]
+    },
+    {
+        "vid": "Vandalism_1",
+        "duration_s": 33.467,
+        "spans": [
+            [
+                18.8,
+                27.4
+            ]
+        ]
+    },
+    {
+        "vid": "Assault_11",
+        "duration_s": 27.2,
+        "spans": [
+            [
+                0,
+                5.8
+            ]
+        ]
+    },
+    {
+        "vid": "People_falling_20",
+        "duration_s": 8.409,
+        "spans": [
+            [
+                2.6,
+                5.2
+            ]
+        ]
+    },
+    {
+        "vid": "Object_falling_19",
+        "duration_s": 2.867,
+        "spans": [
+            [
+                0.5,
+                2.834
+            ]
+        ]
+    },
+    {
+        "vid": "Robbery_28",
+        "duration_s": 23.867,
+        "spans": [
+            [
+                1.8,
+                23.834
+            ]
+        ]
+    },
+    {
+        "vid": "Object_falling_21",
+        "duration_s": 14.9,
+        "spans": [
+            [
+                5.8,
+                7.2
+            ]
+        ]
+    },
+    {
+        "vid": "Vandalism_4",
+        "duration_s": 21.822,
+        "spans": [
+            [
+                17.117,
+                17.718
+            ]
+        ]
+    },
+    {
+        "vid": "People_falling_1",
+        "duration_s": 10.945,
+        "spans": [
+            [
+                1.802,
+                3.47
+            ]
+        ]
+    },
+    {
+        "vid": "Robbery_17",
+        "duration_s": 16.84,
+        "spans": [
+            [
+                1.4,
+                3.8
+            ]
+        ]
+    },
+    {
+        "vid": "Robbery_4",
+        "duration_s": 9.48,
+        "spans": [
+            [
+                1.2,
+                9.2
+            ]
+        ]
+    },
+    {
+        "vid": "Explosion_11",
+        "duration_s": 17.967,
+        "spans": [
+            [
+                3.6,
+                6.533
+            ]
+        ]
+    },
+    {
+        "vid": "Vandalism_9",
+        "duration_s": 15.416,
+        "spans": [
+            [
+                2.102,
+                9.243
+            ]
+        ]
+    },
+    {
+        "vid": "Traffic_accident_15",
+        "duration_s": 12.012,
+        "spans": [
+            [
+                2.4,
+                7.8
+            ]
+        ]
+    },
+    {
+        "vid": "People_falling_7",
+        "duration_s": 9.143,
+        "spans": [
+            [
+                3.904,
+                4.905
+            ]
+        ]
+    },
+    {
+        "vid": "Object_falling_14",
+        "duration_s": 13.167,
+        "spans": [
+            [
+                4.4,
+                12.8
+            ]
+        ]
+    },
+    {
+        "vid": "Assault_4",
+        "duration_s": 17.184,
+        "spans": [
+            [
+                1.4,
+                16.8
+            ]
+        ]
+    },
+    {
+        "vid": "Vandalism_3",
+        "duration_s": 13.581,
+        "spans": [
+            [
+                2,
+                12.2
+            ]
+        ]
+    },
+    {
+        "vid": "Water_incident_6",
+        "duration_s": 25.993,
+        "spans": [
+            [
+                0,
+                25.6
+            ]
+        ]
+    },
+    {
+        "vid": "People_falling_28",
+        "duration_s": 7.742,
+        "spans": [
+            [
+                4,
+                7.4
+            ]
+        ]
+    },
+    {
+        "vid": "People_falling_14",
+        "duration_s": 7.508,
+        "spans": [
+            [
+                2.903,
+                4.471
+            ]
+        ]
+    },
+    {
+        "vid": "People_falling_16",
+        "duration_s": 9.577,
+        "spans": [
+            [
+                3.4,
+                5.2
+            ]
+        ]
+    },
+    {
+        "vid": "Traffic_accident_16",
+        "duration_s": 8.442,
+        "spans": [
+            [
+                4.037,
+                5.039
+            ]
+        ]
+    },
+    {
+        "vid": "Shooting_6",
+        "duration_s": 12.36,
+        "spans": [
+            [
+                1.8,
+                9.6
+            ]
+        ]
+    },
+    {
+        "vid": "Fighting_12",
+        "duration_s": 24.9,
+        "spans": [
+            [
+                11.2,
+                24.6
+            ]
+        ]
+    },
+    {
+        "vid": "People_falling_5",
+        "duration_s": 7.008,
+        "spans": [
+            [
+                4,
+                5.4
+            ]
+        ]
+    },
+    {
+        "vid": "Fighting_3",
+        "duration_s": 34.4,
+        "spans": [
+            [
+                11.2,
+                34.2
+            ]
+        ]
+    },
+    {
+        "vid": "Shooting_2",
+        "duration_s": 9.48,
+        "spans": [
+            [
+                4.6,
+                8
+            ]
+        ]
+    },
+    {
+        "vid": "Fire_12",
+        "duration_s": 127.2,
+        "spans": [
+            [
+                27.2,
+                102.8
+            ]
+        ]
+    },
+    {
+        "vid": "Object_falling_7",
+        "duration_s": 13.147,
+        "spans": [
+            [
+                7,
+                10.8
+            ]
+        ]
+    },
+    {
+        "vid": "Fire_22",
+        "duration_s": 14.634,
+        "spans": [
+            [
+                3.9,
+                12.601
+            ]
+        ]
+    },
+    {
+        "vid": "Fighting_7",
+        "duration_s": 14.067,
+        "spans": [
+            [
+                0,
+                14.067
+            ]
+        ]
+    },
+    {
+        "vid": "Traffic_accident_21",
+        "duration_s": 23.157,
+        "spans": [
+            [
+                4.004,
+                5.939
+            ]
+        ]
+    },
+    {
+        "vid": "Fighting_13",
+        "duration_s": 69.08,
+        "spans": [
+            [
+                26.08,
+                60.64
+            ]
+        ]
+    },
+    {
+        "vid": "Object_falling_11",
+        "duration_s": 13.247,
+        "spans": [
+            [
+                5.572,
+                7.741
+            ]
+        ]
+    },
+    {
+        "vid": "Explosion_1",
+        "duration_s": 12.167,
+        "spans": [
+            [
+                0,
+                4.333
+            ]
+        ]
+    },
+    {
+        "vid": "Robbery_11",
+        "duration_s": 17.918,
+        "spans": [
+            [
+                2.336,
+                17.885
+            ]
+        ]
+    },
+    {
+        "vid": "Shooting_4",
+        "duration_s": 9.467,
+        "spans": [
+            [
+                0.7,
+                9.434
+            ]
+        ]
+    },
+    {
+        "vid": "Traffic_accident_31",
+        "duration_s": 16.1,
+        "spans": [
+            [
+                8.6,
+                12.4
+            ]
+        ]
+    },
+    {
+        "vid": "Shooting_5",
+        "duration_s": 7.08,
+        "spans": [
+            [
+                5.76,
+                7.04
+            ]
+        ]
+    },
+    {
+        "vid": "Traffic_accident_39",
+        "duration_s": 20.12,
+        "spans": [
+            [
+                5.92,
+                8.04
+            ]
+        ]
+    }
+]

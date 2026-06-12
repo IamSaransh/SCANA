@@ -1,6 +1,0 @@
-[submodule "RethinkingVAD"]
-	path = RethinkingVAD
-	url = https://github.com/Kamino666/RethinkingVAD.git
-[submodule "lavad/lavad"]
-	path = lavad/lavad
-	url = https://github.com/lucazanella/lavad.git

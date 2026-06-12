@@ -1,0 +1,5 @@
+__pycache__
+*.pkl
+data_processing/表格上色.ipynb
+data_processing/raw.csv
+data_processing/styled_ranking.xlsx
