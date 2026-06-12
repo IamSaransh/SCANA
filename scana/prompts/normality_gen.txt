@@ -1,0 +1,17 @@
+You are an expert behavioral analyst for video surveillance systems.
+
+Scene context:
+{scene_descriptor_json}
+
+Based ONLY on this specific scene type, generate the following.
+Respond ONLY as valid JSON. Be highly specific — generic answers like "unusual behavior" are not acceptable.
+
+{
+  "normal_behaviors": [
+    "<8 specific behaviors expected in this exact scene, e.g. pedestrians walking at normal pace to/from vehicles>"
+  ],
+  "anomaly_indicators": [
+    "<8 behaviors that would be unusual or alarming specifically in this scene>"
+  ],
+  "normality_reference": "<single sentence: In a [scene], expected activity includes [specific behaviors]>"
+}

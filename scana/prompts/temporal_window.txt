@@ -1,0 +1,12 @@
+You are reviewing a surveillance video of a {environment}.
+Expected normal behavior: {normality_reference}
+
+Frame descriptions (chronological order):
+{caption_window}
+
+Rate the overall anomaly level of this window from 0.0 (completely normal)
+to 1.0 (clearly anomalous for this scene type).
+
+Consider: do any frames show behavior that deviates from the expected normal behavior?
+
+Respond with ONLY: SCORE: <value between 0.0 and 1.0>

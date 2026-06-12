@@ -1,0 +1,39 @@
+You are analyzing a surveillance video of a {environment}.
+
+Expected normal behavior: {normality_reference}
+
+Below are frame-by-frame descriptions in chronological order.
+Frame numbers are provided. Analyze carefully.
+
+{caption_sequence}
+
+Think step by step:
+1. Read each frame description carefully in order.
+2. Find the FIRST frame where behavior deviates from: {normality_reference}
+3. Be precise — the onset is the frame where the anomaly BEGINS, not where it peaks.
+
+Respond with EXACTLY this format:
+ONSET: <frame_number>
+BEHAVIOR: <one sentence describing the anomalous behavior>
+CONFIDENCE: <high | medium | low>
+
+---
+
+For OFFSET detection, use the following variant:
+
+You are analyzing a surveillance video of a {environment}.
+
+Expected normal behavior: {normality_reference}
+
+Below are frame-by-frame descriptions in chronological order.
+
+{caption_sequence}
+
+Think step by step:
+1. Scan from the latest frame backward.
+2. Identify the last frame where anomalous behavior is still present.
+3. The frame AFTER this is where normal behavior resumes.
+
+Respond with EXACTLY this format:
+OFFSET: <frame_number>
+CONFIDENCE: <high | medium | low>

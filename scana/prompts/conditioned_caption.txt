@@ -1,0 +1,6 @@
+This is a {environment} at {time_of_day}.
+Normal behaviors here include: {normal_behaviors_str}.
+
+Describe what is happening in this frame in 2-3 sentences.
+If any of the following unusual behaviors are visible: {anomaly_indicators_str},
+explicitly name them. Only describe what is clearly visible. Do not fabricate.

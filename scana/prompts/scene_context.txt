@@ -1,0 +1,11 @@
+Analyze this surveillance video frame and answer the following questions.
+Respond ONLY as a valid JSON object. No explanation, no markdown, no code blocks.
+
+{
+  "environment": "<indoor parking | hospital corridor | school playground | street | shopping mall | office | other>",
+  "time_of_day": "<nighttime | daytime | dawn_dusk | unknown>",
+  "lighting": "<well-lit | poorly-lit | mixed>",
+  "density": "<sparse | moderate | crowded>",
+  "typical_activities": ["<list 4-6 activities normally expected here>"],
+  "notable_objects": ["<list 3-5 objects typically present>"]
+}

@@ -1,0 +1,49 @@
+# UBnormal dataset configuration for SCANA
+# Zero-shot evaluation — AUC-ROC
+
+dataset: ubnormal
+
+paths:
+  dataset_dir: data/ubnormal
+  root_path: data/ubnormal/frames
+  videos_dir: data/ubnormal/videos
+  annotationfile_path: data/ubnormal/annotations/test.txt
+  temporal_annotation_file: data/ubnormal/annotations/temporal_annotations.txt
+
+pipeline:
+  frame_interval: 16
+  imagefile_template: "{:06d}.jpg"
+  fps: 30.0
+  normal_label: 0
+
+models:
+  vlm: Qwen/Qwen2.5-VL-7B-Instruct
+  llm: meta-llama/Meta-Llama-3-70B-Instruct
+  clip: ViT-L-14
+  clip_pretrained: openai
+
+m1:
+  keyframe_interval: 30
+  max_frames: 10
+
+m3:
+  alpha: 0.6
+
+m4:
+  score_threshold: 0.5
+  delta: 20
+  max_iterations: 3
+  min_window_length: 5
+
+outputs:
+  scene_descriptors: outputs/scene_descriptors/ubnormal
+  normality_rules: outputs/normality_rules/ubnormal
+  captions: outputs/captions/ubnormal
+  llm_summaries: outputs/llm_summaries/ubnormal
+  llm_scores: outputs/llm_scores/ubnormal
+  clip_scores: outputs/scores/ubnormal
+  refined_segments: outputs/refined_segments/ubnormal
+  results: outputs/results
+
+metrics:
+  - auc
